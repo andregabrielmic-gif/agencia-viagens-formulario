@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Resumo do Cliente</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="overlay">
+    <div class="container resumo">
+        <h2>Resumo da Solicitação 📋</h2>
+
+        <p><strong>Nome:</strong> {{ dados.nome }}</p>
+        <p><strong>WhatsApp:</strong> {{ dados.whatsapp }}</p>
+        <p><strong>E-mail:</strong> {{ dados.email }}</p>
+
+        <hr>
+
+        <p><strong>Destino:</strong> {{ dados.destino }}</p>
+        <p><strong>Data de ida:</strong> {{ dados.data_ida }}</p>
+        <p><strong>Data de retorno:</strong> {{ dados.data_volta }}</p>
+        <p><strong>Duração:</strong> {{ dados.dias }} dias</p>
+        <p><strong>Pessoas:</strong> {{ dados.pessoas }}</p>
+        <p><strong>Orçamento:</strong> {{ dados.orcamento }}</p>
+        <p><strong>Passaporte:</strong> {{ dados.passaporte }}</p>
+        <p><strong>Tipo de viagem:</strong> {{ dados.tipo }}</p>
+
+        <div class="link">
+            <a href="/">Novo atendimento</a>
+        </div>
+    </div>
+</div>
+
+</body>

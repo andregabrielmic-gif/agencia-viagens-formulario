@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Agência de Viagens</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="overlay">
+    <div class="container">
+        <h2>Planeje sua Viagem ✈️</h2>
+
+        <form action="/resumo" method="post">
+            <input type="text" name="nome" placeholder="Seu nome" required>
+            <input type="text" name="whatsapp" placeholder="WhatsApp" required>
+            <input type="email" name="email" placeholder="E-mail" required>
+
+            <input type="text" name="destino" placeholder="Destino dos sonhos 🌍" required>
+
+            <label>Data de ida</label>
+            <input type="date" name="data_ida" required>
+
+            <label>Data de retorno</label>
+            <input type="date" name="data_volta" required>
+
+            <input type="number" name="pessoas" placeholder="Quantidade de pessoas">
+            <input type="text" name="orcamento" placeholder="Orçamento estimado">
+
+            <select name="passaporte">
+                <option value="">Possui passaporte?</option>
+                <option>Sim</option>
+                <option>Não</option>
+            </select>
+
+            <input type="text" name="tipo" placeholder="Tipo de viagem (turismo, lua de mel...)">
+
+            <button type="submit">Quero meu orçamento 💙</button>
+        </form>
+    </div>
+</div>
+
+</body>
+</html>
